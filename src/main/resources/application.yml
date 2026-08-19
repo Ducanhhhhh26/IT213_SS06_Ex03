@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Ex03
+  ai:
+    openai:
+      api-key: 
+      base-url: https://openrouter.ai/api/v1
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.3
+  devtools:
+    restart:
+      enabled: false
+
+server:
+  port: 8080
